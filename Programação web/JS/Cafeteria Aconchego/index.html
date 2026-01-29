@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafeteria Aconchego</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="home">
+    <div class="container navegacao">
+      <div class="brand">
+        <a href="#home" class="logo">Cafeteria <span>Aconchego</span></a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner Hero -->
+    <section id="banner" class="banner">
+      <div class="container banner-content">
+        <h1>Bem-vindo ao Aconchego do Sabor</h1>
+        <p class="subtitle">Café fresco, doces caseiros e um ambiente que abraça.</p>
+        <a class="btn btn-primary" href="#cardapio">Ver Cardápio</a>
+      </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="cardapio" class="container section cardapio">
+      <h2 class="section-title">Nosso Cardápio</h2>
+      <p class="section-lead">Sabores preparados com carinho — coffees, bebidas especiais e petiscos.</p>
+
+      <div class="grid-produtos" role="list">
+        <!-- Produto 1 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/Cappuccino.jpg" alt="Cappuccino" loading="lazy">
+          <div class="produto-body">
+            <h3>Cappuccino</h3>
+            <p class="descricao">Espresso com leite vaporizado e espuma cremosa.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 8,50</span>
+              <button class="btn btn-ghost" aria-label="Pedir Cappuccino">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 2 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/chagelado.jpg" alt="Chá" loading="lazy">
+          <div class="produto-body">
+            <h3>Chá Gelado</h3>
+            <p class="descricao">Chá saboroso com morango, laranja ou limão.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 9,00</span>
+              <button class="btn btn-ghost" aria-label="Pedir chá">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 3 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/chocolatequente.jpg" alt="chocolatequente" loading="lazy">
+          <div class="produto-body">
+            <h3>Mocha Chocolate</h3>
+            <p class="descricao">Leite com chocolate nobre, chantilly e toque de chocolate.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 11,00</span>
+              <button class="btn btn-ghost" aria-label="Pedir Chocolate quente">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 4 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/pao de queijo.jpeg" alt="Pão de queijo" loading="lazy">
+          <div class="produto-body">
+            <h3>Pão de Queijo</h3>
+            <p class="descricao">Quentinho, recheado e perfeito para acompanhar seu café.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 6,00</span>
+              <button class="btn btn-ghost" aria-label="Pedir Pão de Queijo">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 5 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/bolodecenoura.jpeg" alt="Bolo de cenoura" loading="lazy">
+          <div class="produto-body">
+            <h3>Bolo de Cenoura</h3>
+            <p class="descricao">Fatia generosa com cobertura de chocolate.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 10,00</span>
+              <button class="btn btn-ghost" aria-label="Pedir Bolo de Cenoura">Pedir</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 6 -->
+        <article class="produto" role="listitem">
+          <img src="imagens/croassaint.jpeg" alt="Croassaint" loading="lazy">
+          <div class="produto-body">
+            <h3>Croassaint</h3>
+            <p class="descricao">Delicioso Croassaint com massa foleada e recheio.</p>
+            <div class="produto-footer">
+              <span class="preco">R$ 12,00</span>
+              <button class="btn btn-ghost" aria-label="Pedir Croassaint">Pedir</button>x'
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="container section sobre">
+      <h2 class="section-title">Sobre a Cafeteria</h2>
+      <p>Somos um espaço da comunidade que serve café de qualidade com receitas caseiras. Ambiente acolhedor, Wi-Fi grátis e atendimento familiar.</p>
+      <ul class="highlights">
+        <li>Torra própria</li>
+        <li>Ingredientes locais</li>
+        <li>Ambiente tranquilo para estudo e trabalho</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer id="contato" class="footer">
+    <div class="container footer-inner">
+      <div class="contact">
+        <h3>Contato</h3>
+        <p>Rua das Flores, 123 — Centro</p>
+        <p>Telefone: (00) 1234-5678</p>
+        <p>Horário: Seg–Sex 8:00–19:00 • Sáb 9:00–15:00</p>
+      </div>
+      <div class="social">
+        <h3>Siga-nos</h3>
+        <p><a href="#" aria-label="Instagram (placeholder)">Instagram</a></p>
+        <p><a href="#" aria-label="Facebook (placeholder)">Facebook</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="year"></span> Cafeteria Aconchego — Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <script>
+    // Hambúrguer toggle
+    const hamburger = document.getElementById('hamburger');
+    const menu = document.getElementById('menu');
+    hamburger.addEventListener('click', () => {
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true' || false;
+      hamburger.setAttribute('aria-expanded', !expanded);
+      menu.classList.toggle('open');
+    });
+
+    // Atualiza ano no rodapé
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
